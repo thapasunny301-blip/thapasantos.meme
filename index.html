@@ -1,11 +1,99 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering & Biology Portfolio</title>
+    <!-- Professional minimalist stylesheet link -->
+    <link rel="stylesheet" href="https://unpkg.com/mvp.css"> 
+    <style>
+        :root { --color-brand: #0066cc; }
+        body { max-width: 900px; margin: 0 auto; padding: 20px; font-family: system-ui, sans-serif; }
+        header { display: flex; align-items: center; gap: 30px; margin-bottom: 40px; text-align: left; }
+        .profile-img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 3px solid var(--color-brand); }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .tag { display: inline-block; background: #e0e0e0; color: #333; padding: 4px 10px; margin: 4px; border-radius: 4px; font-size: 0.9em; }
+        section { margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px; }
+        h2 { color: var(--color-brand); }
+    </style>
 </head>
 <body>
-    <h1>Welcome to My Engineering Portfolio</h1>
-    <p>Mechanical Engineering Student with a Biology Minor.</p>
-    <p>I design systems inspired by nature and medical technologies.</p>
+
+    <!-- Header Section: Photo and Introduction -->
+    <header>
+        <!-- Temporary placeholder photo. We will replace this with your real photo next! -->
+        <img src="https://picsum.photos" alt="Profile Photo" class="profile-img">
+        <div>
+            <h1>Your Name</h1>
+            <h3>Mechanical Engineering Major | Biology Minor</h3>
+            <p>Driven by the intersection of mechanical systems and biological design. Developing nature-inspired engineering solutions and medical technologies.</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Research Topics & Interests -->
+        <div class="grid-2">
+            <section>
+                <h2>🔬 Research Topics & Fields</h2>
+                <ul>
+                    <li><strong>Biomimicry:</strong> Translating biological structures into robust mechanical mechanisms.</li>
+                    <li><strong>Biomechanics:</strong> Kinematics and structural analysis of human musculoskeletal tissue.</li>
+                    <li><strong>Medical Devices:</strong> Designing smart prosthetic systems and minimally invasive surgical tools.</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2>🌱 Fields of Interest</h2>
+                <ul>
+                    <li>Additive Manufacturing / 3D Bio-printing</li>
+                    <li>Computational Fluid Dynamics (CFD) in Cardiovascular Systems</li>
+                    <li>Rehabilitative Engineering</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Skills and Languages -->
+        <div class="grid-2">
+            <section>
+                <h2>🛠️ Technical Skills</h2>
+                <div>
+                    <span class="tag">SolidWorks (CAD)</span>
+                    <span class="tag">MATLAB</span>
+                    <span class="tag">FEA / ANSYS</span>
+                    <span class="tag">3D Printing</span>
+                    <span class="tag">CNC Machining</span>
+                    <span class="tag">Cell Culture Lab Techniques</span>
+                </div>
+            </section>
+
+            <section>
+                <h2>🗣️ Languages</h2>
+                <ul>
+                    <li><strong>English:</strong> Native / Professional</li>
+                    <li><strong>Language 2:</strong> Intermediate / Fluent (Edit me!)</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Academic Notes & Coursework -->
+        <section>
+            <h2>📚 Academic Projects & Notes</h2>
+            <p>Welcome to my knowledge repository. Below are documentations of my engineering builds and biological studies:</p>
+            <article>
+                <h3>Design Project: Bio-Inspired Robot Kinematics</h3>
+                <p>A brief summary of your project goes here. Explain the problem, your engineering approach, and the final structural analysis testing results.</p>
+            </article>
+            <article>
+                <h3>Lab Study: Structural Mechanics of Bone Tissue</h3>
+                <p>Analyzing the stress-strain behavior of porous cortical bone analogs under compressive structural loads.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>© 2026 | Built via GitHub Pages</p>
+    </footer>
+
 </body>
 </html>
